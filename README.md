@@ -1,146 +1,166 @@
 <div align="center">
 
-# ⚡ Hi there, I'm <a href="https://github.com/niraj987">Niraj Kumar</a> 🚀
+# ⚡ Hi, I'm <a href="https://niraj-portfolio-app.vercel.app/">Niraj Kumar</a> 🚀
 
-### 💻 Full-Stack AI Developer | 🧠 Data Science & ML Engineer | 📊 Business Analytics Enthusiast
+### 🧠 Autonomous AI Systems Architect | 📊 Applied Machine Learning & Quant Risk Engineer | 💻 Full-Stack AI Developer
 
 <p align="center">
   <a href="https://github.com/niraj987">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Stack+AI+%26+Web+Developer;Data+Science+%26+Machine+Learning+Engineer;RAG+%26+LLM+Agent+Architect;Power+BI+%26+SQL+Analytics+Specialist" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&pause=1200&color=0EA5E9&center=true&vCenter=true&width=700&lines=Autonomous+Multi-Agent+Architect+(LangGraph+%2B+Co-Pilots);Applied+Machine+Learning+%26+Explainable+AI+(XAI);Full-Stack+AI+Applications+(FastAPI+%2B+React+19+%2B+Next.js);Quantitative+Risk+Engines+%26+Predictive+Analytics" alt="Typing SVG" />
   </a>
 </p>
 
-[![Profile Views](https://komarev.com/normal-badge/?id=niraj987&color=007ACC&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/niraj987)
-[![GitHub Followers](https://img.shields.io/github/followers/niraj987?style=for-the-badge&color=8A2BE2&label=FOLLOWERS)](https://github.com/niraj987)
-[![Repositories](https://img.shields.io/github/repositories/niraj987?style=for-the-badge&color=2EA44F&label=REPOSITORIES)](https://github.com/niraj987?tab=repositories)
+<p align="center">
+  <a href="https://niraj-portfolio-app.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-Live_Site-0284C7?style=for-the-badge" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/kumarniraj04/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:kumarniraj11045@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/niraj987?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub_Repos-50+-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-### 🌟 About Me
+### 👨‍💻 Executive Summary
 
 ```yaml
 Name: Niraj Kumar
-Education: B.Tech in Computer Science & Engineering (LPU)
-Focus_Areas: [Data Science, Machine Learning, Full-Stack Web Dev, RAG Systems]
-Core_Tech: [Python, SQL, JavaScript, Scikit-Learn, Power BI, Streamlit, Gemini API]
-Status: 🚀 Building next-gen AI platforms & interactive data tools!
+Education: B.Tech in Computer Science & Engineering (Lovely Professional University)
+Specialization: [Autonomous AI Agents, Predictive Machine Learning, Explainable AI (XAI), Full-Stack Systems]
+Core_Tech_Stack: [Python, FastAPI, React 19, Next.js, LangGraph, Scikit-Learn, PostgreSQL, Docker]
+Current_Focus: "Engineering production-grade AI agents, clinical decision support systems, and quantitative risk monitors."
+Portfolio: https://niraj-portfolio-app.vercel.app/
 Contact: kumarniraj11045@gmail.com
 ```
 
-* 🎓 **Computer Science & Engineering** student at *Lovely Professional University*.
-* 🧠 Passionate about **Machine Learning Models, Predictive Analytics & AI Agent Architectures**.
-* 🌐 Experienced in creating **RAG Vector Search engines, DSA Visualizers, and Glassmorphic Web Apps**.
-* 📊 Expert in **Exploratory Data Analysis (EDA), Statistical Modeling, and Power BI Dashboards**.
-* 📬 Connect with me on **[LinkedIn](https://www.linkedin.com/in/kumarniraj04/)** or via email at **[kumarniraj11045@gmail.com](mailto:kumarniraj11045@gmail.com)**.
+* 🔬 **Applied AI & Clinical Decision Support:** Designing autonomous agent pipelines (Patient Health Assistant & Doctor Clinical Co-Pilot) backed by explainable ML engines (z-score feature contributions & SHAP values).
+* 📈 **Quantitative & Risk Modeling:** Engineered portfolio risk monitors (Value-at-Risk, Expected Shortfall) and end-to-end loan default prediction scorecards.
+* 🤖 **Multi-Agent Systems & RAG:** Architecting deterministic, zero-hallucination agentic workflows using **LangGraph**, **Gemini API**, and vector search retrieval.
+* ⚡ **High-Performance Full-Stack:** Building ultra-fast, glassmorphic interfaces with **React 19**, **Vite**, **Next.js**, and asynchronous **FastAPI / Express** backends.
 
 ---
 
-### 🛠️ Tech Stack & Digital Toolkit
+### 🚀 Featured Flagship Projects
 
-<details open>
-<summary><b>💻 Languages & Core Foundations</b></summary>
-<br/>
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-</details>
-
-<details open>
-<summary><b>🧠 Data Science, Machine Learning & AI</b></summary>
-<br/>
-<p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/Google_Gemini_AI-8E75C2?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Gemini API" />
-  <img src="https://img.shields.io/badge/NLP-4B0082?style=for-the-badge&logo=spacy&logoColor=white" alt="NLP" />
-  <img src="https://img.shields.io/badge/RAG_Vector_Search-008080?style=for-the-badge" alt="RAG" />
-</p>
-</details>
-
-<details open>
-<summary><b>📊 Data Visualization, Frameworks & Tools</b></summary>
-<br/>
-<p align="left">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-</p>
-</details>
-
----
-
-### 💼 Featured Projects & Live Demos
-
-| Project Name | Highlights & Description | Tech Stack | Live Links |
+| Project & Repository | Subsystem & Key Architectural Highlights | Tech Stack | Quick Links |
 | :--- | :--- | :--- | :---: |
-| 🚀 **[EduFlow AI](https://github.com/niraj987/eduflow-ai)** | AI-powered personalized learning platform with DSA Graph Pathfinding visualizers, client-side ML predictors, RAG vector search, and Gemini 1.5 audio narration. | `Vanilla JS` `Glassmorphism` `Gemini AI` `RAG` | [<img src="https://img.shields.io/badge/Live_Demo-007ACC?style=flat-square&logo=google-chrome&logoColor=white" />](https://niraj987.github.io/eduflow-ai/) |
-| 🩺 **[Student Mental Health Analytics](https://github.com/niraj987/student-social-media-mental-health)** | Interactive analytics & risk classification engine scoring the impact of social media engagement patterns on student mental wellness. | `Python` `Streamlit` `Scikit-Learn` `Seaborn` | [<img src="https://img.shields.io/badge/Live_Docs-2EA44F?style=flat-square&logo=github-pages&logoColor=white" />](https://niraj987.github.io/student-social-media-mental-health/) |
-| 💳 **[Credit Risk Modeling](https://github.com/niraj987/Credit-Risk-Modeling)** | Probability of Default (PD) scoring engine, credit risk scorecards, and financial loan distribution analysis dashboard. | `Python` `Streamlit` `Pandas` `ML Scorecards` | [<img src="https://img.shields.io/badge/Live_Docs-2EA44F?style=flat-square&logo=github-pages&logoColor=white" />](https://niraj987.github.io/Credit-Risk-Modeling/) |
-| 📈 **[Social Media Sentiment Analysis](https://github.com/niraj987/sentiment-analysis-social-media)** | NLP text processing pipeline categorizing social media feed sentiment into Positive, Negative, or Neutral with timeline metrics. | `Python` `NLTK` `Streamlit` `Scikit-Learn` | [<img src="https://img.shields.io/badge/Live_Docs-2EA44F?style=flat-square&logo=github-pages&logoColor=white" />](https://niraj987.github.io/sentiment-analysis-social-media/) |
-| 🛡️ **[Credit Card Fraud Detection](https://github.com/niraj987/Credit-card-fraud-Detection)** | Machine learning anomaly classification model trained on highly imbalanced financial datasets using Precision-Recall threshold tuning. | `Python` `Scikit-Learn` `Precision-Recall` `Streamlit` | [<img src="https://img.shields.io/badge/Live_Docs-2EA44F?style=flat-square&logo=github-pages&logoColor=white" />](https://niraj987.github.io/Credit-card-fraud-Detection/) |
+| 🏥 **[MedAssist AI — Clinical Co-Pilot](https://github.com/niraj987/CapstoneProject)** | Full-stack clinical intelligence platform featuring **Dual Autonomous AI Agents** (Patient Health Assistant & Doctor Decision Co-Pilot), a **Multi-Disease Risk Engine** (Diabetes, Heart Disease, Breast Cancer biopsy), z-score explainability, and a modern glassmorphic dashboard. | `FastAPI` `React 19` `Scikit-Learn` `Dual-DB (PostgreSQL/SQLite)` | [**Repo & PR**](https://github.com/niraj987/CapstoneProject) • [**Details**](https://github.com/kapilsaklani/CapstoneProject/pull/1) |
+| 📊 **[Earnings Desk](https://github.com/niraj987/earnings-desk)** | Institutional Multi-Agent Financial Analysis Platform built with **LangGraph** for zero-hallucination earnings note synthesis with 100% provenance verification across complex corporate 10-K filings and financial disclosures. | `LangGraph` `Node.js` `Express` `React` `SQLite` | [**Repository**](https://github.com/niraj987/earnings-desk) |
+| 🛡️ **[Aegis Risk Monitor](https://github.com/niraj987/aegis-risk-monitor)** | Near-real-time institutional portfolio risk monitoring engine computing **Value-at-Risk (VaR)**, **Expected Shortfall**, historical drawdowns, and automated anomaly alerts with a human-in-the-loop review queue. | `Next.js` `Express` `Financial ML` `TailwindCSS` | [**Repository**](https://github.com/niraj987/aegis-risk-monitor) |
+| 💳 **[Credit Risk Modeling](https://github.com/niraj987/Credit-Risk-Modeling)** | End-to-end loan default prediction pipeline with Probability of Default (PD) scoring, regulatory scorecard metrics, interactive **Streamlit** dashboard, and **SHAP** feature attribution. | `Python` `Streamlit` `Scikit-Learn` `SHAP` `Pandas` | [**Repository**](https://github.com/niraj987/Credit-Risk-Modeling) |
+| 🪙 **[JH Crypto Analytics](https://github.com/niraj987/jh-crypto-analytics)** | Quantitative crypto intelligence platform leveraging multi-agent workflows for technical indicator consensus, sentiment aggregation, and holding/selling trade signal formulation. | `Multi-Agents` `Quant Analysis` `Full-Stack` `Chart.js` | [**Repository**](https://github.com/niraj987/jh-crypto-analytics) |
+| 🌐 **[Data Science & 3D Portfolio](https://github.com/niraj987/Niraj-Portfolio-App)** | Interactive web portfolio featuring modern 3D graphics, project showcases, real-time analytics demos, and resume timeline. | `React` `Three.js / 3D` `Vercel` `Glassmorphism` | [**Live Site**](https://niraj-portfolio-app.vercel.app/) |
 
 ---
 
-### 📊 GitHub Analytics & Contribution Stats
+### 🛠️ Technical Arsenal & Digital Skills
+
+<table>
+  <tr>
+    <td width="25%" valign="top"><b>💻 Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><b>🧠 AI, ML & Data Science</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+      <img src="https://img.shields.io/badge/LangGraph-Agentic_AI-0284C7?style=flat-square" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/SHAP_/_XAI-Explainable_AI-7C3AED?style=flat-square" alt="SHAP" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Google_Gemini-8E75C2?style=flat-square&logo=google-gemini&logoColor=white" alt="Gemini" />
+      <img src="https://img.shields.io/badge/RAG_Vector_Search-008080?style=flat-square" alt="RAG" />
+      <img src="https://img.shields.io/badge/NLP_/_NLTK-4B0082?style=flat-square" alt="NLP" />
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><b>🌐 Full-Stack & Frameworks</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><b>🗄️ Database, Cloud & Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=power-bi&logoColor=black" alt="Power BI" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="Actions" />
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 Real-Time GitHub Analytics & Metrics
 
 <div align="center">
-  <table align="center" style="border: none; width: 100%;">
+  <table align="center" style="border: none; border-collapse: collapse;">
     <tr>
-      <td align="center" style="border: none; padding: 10px;">
-        <img src="https://github-readme-stats.vercel.app/api?username=niraj987&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Niraj's GitHub Stats" width="410" />
+      <td align="center" style="border: none; padding: 6px;">
+        <img src="https://github-readme-stats.vercel.app/api?username=niraj987&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="Niraj's GitHub Stats" width="415" />
       </td>
-      <td align="center" style="border: none; padding: 10px;">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niraj987&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="380" />
+      <td align="center" style="border: none; padding: 6px;">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niraj987&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" width="385" />
       </td>
     </tr>
   </table>
   <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=niraj987&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=niraj987&theme=tokyonight&hide_border=true&fire=38BDF8&ring=0284C7" alt="GitHub Streak" />
 </div>
 
 ---
 
-### 🌐 Connect With Me
+### 📬 Get In Touch
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/kumarniraj04/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="mailto:kumarniraj11045@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-&nbsp;
-<a href="https://github.com/niraj987" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
+  <p>I am always open to discussing <b>applied AI engineering, machine learning pipelines, multi-agent frameworks, and high-impact full-stack development</b>.</p>
+  
+  <a href="https://www.linkedin.com/in/kumarniraj04/" target="_blank">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:kumarniraj11045@gmail.com">
+    <img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://niraj-portfolio-app.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_Portfolio-0284C7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
 </div>
 
 <br />
 
 <div align="center">
-  <sub>Designed with ❤️ by <a href="https://github.com/niraj987">Niraj Kumar</a></sub>
+  <sub>⚡ <i>"The best way to predict the future is to build intelligent systems that engineer it."</i> • Built with passion by <b>Niraj Kumar</b></sub>
 </div>
